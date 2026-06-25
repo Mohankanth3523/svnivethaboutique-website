@@ -1102,7 +1102,23 @@ footer{
     }
 
 }
+footer a{
 
+    color:var(--gold);
+
+    text-decoration:none;
+
+    transition:.3s;
+
+}
+
+footer a:hover{
+
+    color:var(--gold-light);
+
+    text-decoration:underline;
+
+}
 /* ==========================
    END OF CSS
 ========================== */
