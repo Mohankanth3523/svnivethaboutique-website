@@ -1,0 +1,229 @@
+/* ==========================================
+   RESET
+========================================== */
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* ==========================================
+   ROOT
+========================================== */
+
+html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+}
+
+
+/* ==========================================
+   BODY
+========================================== */
+
+body {
+    min-height: 100vh;
+    background: var(--color-background);
+    color: var(--color-text-primary);
+    font-family: var(--font-body);
+    font-size: var(--font-body);
+    line-height: var(--line-height-body);
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+}
+
+
+/* ==========================================
+   MEDIA
+========================================== */
+
+img,
+picture,
+video,
+canvas,
+svg {
+    display: block;
+    max-width: 100%;
+}
+
+img {
+    height: auto;
+}
+
+
+/* ==========================================
+   LINKS
+========================================== */
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+
+/* ==========================================
+   LISTS
+========================================== */
+
+ul,
+ol {
+    list-style: none;
+}
+
+
+/* ==========================================
+   BUTTONS
+========================================== */
+
+button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font: inherit;
+}
+
+
+/* ==========================================
+   FORM ELEMENTS
+========================================== */
+
+input,
+textarea,
+select,
+button {
+    font: inherit;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    outline: none;
+    border: none;
+    background: transparent;
+}
+
+textarea {
+    resize: vertical;
+}
+
+
+/* ==========================================
+   TABLE
+========================================== */
+
+table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+
+/* ==========================================
+   HEADINGS
+========================================== */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-weight: inherit;
+}
+
+
+/* ==========================================
+   PARAGRAPHS
+========================================== */
+
+p {
+    max-width: 75ch;
+}
+
+
+/* ==========================================
+   HR
+========================================== */
+
+hr {
+    border: none;
+}
+
+
+/* ==========================================
+   FOCUS
+========================================== */
+
+:focus-visible {
+    outline: 3px solid var(--color-secondary);
+    outline-offset: 3px;
+}
+
+
+/* ==========================================
+   SELECTION
+========================================== */
+
+::selection {
+    background: var(--color-primary);
+    color: #ffffff;
+}
+
+
+/* ==========================================
+   SCROLLBAR
+========================================== */
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--color-background);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--color-primary);
+    border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--color-secondary);
+}
+
+
+/* ==========================================
+   MAIN ELEMENTS
+========================================== */
+
+header,
+main,
+section,
+footer,
+article,
+aside,
+nav {
+    display: block;
+}
+
+
+/* ==========================================
+   DISABLED
+========================================== */
+
+button:disabled,
+input:disabled,
+select:disabled,
+textarea:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}

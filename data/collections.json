@@ -1,0 +1,74 @@
+[
+  {
+    "id": "COL001",
+    "name": "Wedding Collection",
+    "slug": "wedding-collection",
+    "title": "Wedding Collection",
+    "description": "Elegant boutique outfits crafted for weddings and grand celebrations.",
+    "image": "assets/images/collections/wedding.webp",
+    "buttonText": "Explore Collection",
+    "displayOrder": 1,
+    "featured": true,
+    "status": "active"
+  },
+  {
+    "id": "COL002",
+    "name": "Festival Collection",
+    "slug": "festival-collection",
+    "title": "Festival Collection",
+    "description": "Celebrate every festival with premium ethnic fashion.",
+    "image": "assets/images/collections/festival.webp",
+    "buttonText": "Explore Collection",
+    "displayOrder": 2,
+    "featured": true,
+    "status": "active"
+  },
+  {
+    "id": "COL003",
+    "name": "Trending",
+    "slug": "trending",
+    "title": "Trending Styles",
+    "description": "Discover the most loved boutique collections.",
+    "image": "assets/images/collections/trending.webp",
+    "buttonText": "Explore Collection",
+    "displayOrder": 3,
+    "featured": true,
+    "status": "active"
+  },
+  {
+    "id": "COL004",
+    "name": "New Arrivals",
+    "slug": "new-arrivals",
+    "title": "New Arrivals",
+    "description": "Fresh arrivals with premium fabrics and modern designs.",
+    "image": "assets/images/collections/new-arrivals.webp",
+    "buttonText": "Explore Collection",
+    "displayOrder": 4,
+    "featured": true,
+    "status": "active"
+  },
+  {
+    "id": "COL005",
+    "name": "Best Sellers",
+    "slug": "best-sellers",
+    "title": "Best Sellers",
+    "description": "Customer favourites selected from our boutique collection.",
+    "image": "assets/images/collections/best-sellers.webp",
+    "buttonText": "Explore Collection",
+    "displayOrder": 5,
+    "featured": true,
+    "status": "active"
+  },
+  {
+    "id": "COL006",
+    "name": "Seasonal Collection",
+    "slug": "seasonal-collection",
+    "title": "Seasonal Collection",
+    "description": "Exclusive seasonal fashion curated for every occasion.",
+    "image": "assets/images/collections/seasonal.webp",
+    "buttonText": "Explore Collection",
+    "displayOrder": 6,
+    "featured": false,
+    "status": "active"
+  }
+]

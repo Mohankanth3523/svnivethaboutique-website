@@ -1,0 +1,215 @@
+/* ==========================================
+   BODY TYPOGRAPHY
+========================================== */
+
+body {
+    font-family: var(--font-body);
+    font-size: var(--font-body);
+    font-weight: var(--font-regular);
+    line-height: var(--line-height-body);
+    color: var(--color-text-primary);
+}
+
+
+/* ==========================================
+   HEADINGS
+========================================== */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--font-heading);
+    color: var(--color-text-primary);
+    line-height: var(--line-height-heading);
+    font-weight: var(--font-bold);
+    letter-spacing: -0.02em;
+}
+
+h1 {
+    font-size: var(--font-h1);
+}
+
+h2 {
+    font-size: var(--font-h2);
+}
+
+h3 {
+    font-size: var(--font-h3);
+}
+
+h4 {
+    font-size: var(--font-h4);
+}
+
+h5 {
+    font-size: var(--font-h5);
+}
+
+h6 {
+    font-size: var(--font-body-lg);
+}
+
+
+/* ==========================================
+   DISPLAY & HERO
+========================================== */
+
+.display-title {
+    font-family: var(--font-heading);
+    font-size: var(--font-display);
+    font-weight: var(--font-bold);
+    line-height: var(--line-height-heading);
+    color: var(--color-text-primary);
+}
+
+.hero-title {
+    font-family: var(--font-heading);
+    font-size: var(--font-hero);
+    font-weight: var(--font-bold);
+    line-height: var(--line-height-heading);
+    color: var(--color-text-primary);
+}
+
+
+/* ==========================================
+   PARAGRAPHS
+========================================== */
+
+p {
+    font-size: var(--font-body);
+    color: var(--color-text-secondary);
+    line-height: var(--line-height-body);
+}
+
+
+/* ==========================================
+   LEAD TEXT
+========================================== */
+
+.lead-text {
+    font-size: var(--font-body-lg);
+    color: var(--color-text-secondary);
+    line-height: var(--line-height-body);
+}
+
+
+/* ==========================================
+   SMALL TEXT
+========================================== */
+
+.small-text {
+    font-size: var(--font-small);
+}
+
+.caption {
+    font-size: var(--font-caption);
+    color: var(--color-text-secondary);
+}
+
+
+/* ==========================================
+   FONT WEIGHT UTILITIES
+========================================== */
+
+.font-light {
+    font-weight: var(--font-light);
+}
+
+.font-regular {
+    font-weight: var(--font-regular);
+}
+
+.font-medium {
+    font-weight: var(--font-medium);
+}
+
+.font-semibold {
+    font-weight: var(--font-semibold);
+}
+
+.font-bold {
+    font-weight: var(--font-bold);
+}
+
+
+/* ==========================================
+   TEXT ALIGNMENT
+========================================== */
+
+.text-left {
+    text-align: left;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.text-right {
+    text-align: right;
+}
+
+
+/* ==========================================
+   TEXT COLORS
+========================================== */
+
+.text-primary {
+    color: var(--color-text-primary);
+}
+
+.text-secondary {
+    color: var(--color-text-secondary);
+}
+
+.text-accent {
+    color: var(--color-secondary);
+}
+
+.text-success {
+    color: var(--color-success);
+}
+
+.text-warning {
+    color: var(--color-warning);
+}
+
+.text-error {
+    color: var(--color-error);
+}
+
+
+/* ==========================================
+   TEXT TRANSFORM
+========================================== */
+
+.text-uppercase {
+    text-transform: uppercase;
+}
+
+.text-capitalize {
+    text-transform: capitalize;
+}
+
+.text-lowercase {
+    text-transform: lowercase;
+}
+
+
+/* ==========================================
+   TEXT DECORATION
+========================================== */
+
+.text-underline {
+    text-decoration: underline;
+}
+
+.text-line-through {
+    text-decoration: line-through;
+}
+
+.text-no-decoration {
+    text-decoration: none;
+}

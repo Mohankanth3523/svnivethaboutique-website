@@ -1,0 +1,143 @@
+[
+  {
+    "id": "P001",
+    "sku": "SVNB-MAXI-001",
+    "slug": "maroon-designer-maxi-dress",
+    "name": "Maroon Designer Maxi Dress",
+    "category": "Customized Maxi Dresses",
+    "subcategory": "Maxi Dresses",
+    "collection": "Wedding Collection",
+    "price": 2499,
+    "originalPrice": 2999,
+    "discount": 17,
+    "images": [
+      "assets/images/products/maxi-1.webp",
+      "assets/images/products/maxi-1-2.webp"
+    ],
+    "thumbnail": "assets/images/products/maxi-1-thumb.webp",
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": ["Maroon", "Black"],
+    "fabric": "Georgette",
+    "pattern": "Embroidered",
+    "occasion": "Wedding",
+    "description": "Premium customized designer maxi dress.",
+    "highlights": [
+      "Premium Fabric",
+      "Custom Stitching",
+      "Elegant Finish"
+    ],
+    "specifications": {
+      "Sleeve": "Full Sleeve",
+      "Neck": "Round Neck",
+      "Length": "Full Length"
+    },
+    "careInstructions": [
+      "Dry Clean Recommended",
+      "Do Not Bleach"
+    ],
+    "availability": "Made To Order",
+    "rating": 4.8,
+    "reviewCount": 128,
+    "featured": true,
+    "newArrival": true,
+    "bestSeller": true,
+    "trending": true,
+    "customizable": true,
+    "readyToWear": false,
+    "displayOrder": 1,
+    "status": "active"
+  },
+  {
+    "id": "P002",
+    "sku": "SVNB-SAREE-001",
+    "slug": "premium-soft-silk-saree",
+    "name": "Premium Soft Silk Saree",
+    "category": "Sarees",
+    "subcategory": "Silk Sarees",
+    "collection": "Festival Collection",
+    "price": 3499,
+    "originalPrice": 3999,
+    "discount": 13,
+    "images": [
+      "assets/images/products/saree-1.webp"
+    ],
+    "thumbnail": "assets/images/products/saree-1-thumb.webp",
+    "sizes": [],
+    "colors": [
+      "Red",
+      "Gold"
+    ],
+    "fabric": "Soft Silk",
+    "pattern": "Zari",
+    "occasion": "Festival",
+    "description": "Elegant soft silk saree with premium zari work.",
+    "highlights": [
+      "Premium Silk",
+      "Traditional Design"
+    ],
+    "specifications": {
+      "Length": "6.3 Meter"
+    },
+    "careInstructions": [
+      "Dry Clean Only"
+    ],
+    "availability": "In Stock",
+    "rating": 4.9,
+    "reviewCount": 95,
+    "featured": true,
+    "newArrival": false,
+    "bestSeller": true,
+    "trending": false,
+    "customizable": false,
+    "readyToWear": true,
+    "displayOrder": 2,
+    "status": "active"
+  },
+  {
+    "id": "P003",
+    "sku": "SVNB-ANA-001",
+    "slug": "designer-anarkali-dress",
+    "name": "Designer Anarkali Dress",
+    "category": "Anarkali Dresses",
+    "subcategory": "Anarkali",
+    "collection": "Trending",
+    "price": 2899,
+    "originalPrice": 3399,
+    "discount": 15,
+    "images": [
+      "assets/images/products/anarkali-1.webp"
+    ],
+    "thumbnail": "assets/images/products/anarkali-1-thumb.webp",
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Green"
+    ],
+    "fabric": "Rayon",
+    "pattern": "Printed",
+    "occasion": "Party",
+    "description": "Stylish designer anarkali dress.",
+    "highlights": [
+      "Comfort Fit",
+      "Premium Finish"
+    ],
+    "specifications": {},
+    "careInstructions": [
+      "Hand Wash"
+    ],
+    "availability": "Ready To Wear",
+    "rating": 4.7,
+    "reviewCount": 62,
+    "featured": true,
+    "newArrival": true,
+    "bestSeller": false,
+    "trending": true,
+    "customizable": false,
+    "readyToWear": true,
+    "displayOrder": 3,
+    "status": "active"
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "websiteName": "SV Nivetha Boutique",
+  "websiteTagline": "Premium Boutique Collection",
+  "websiteDescription": "Premium Boutique Commerce Website",
+  "websiteUrl": "https://www.svnivethaboutique.com",
+
+  "logo": "assets/images/logo.png",
+  "favicon": "favicon.ico",
+
+  "primaryColor": "#7B2334",
+  "secondaryColor": "#D4AF37",
+  "accentColor": "#25D366",
+
+  "currency": "INR",
+  "currencySymbol": "₹",
+
+  "language": "en",
+
+  "phone": "+919080230648",
+  "email": "contact@svnivethaboutique.com",
+  "whatsappNumber": "919080230648",
+
+  "address": "Natrampalli, Jolarpettai, Tirupathur",
+
+  "googleMaps": "",
+
+  "instagram": "",
+  "facebook": "",
+  "youtube": "",
+
+  "businessHours": "Monday - Saturday : 10:00 AM - 8:00 PM",
+
+  "copyright": "© 2026 SV Nivetha Boutique. All Rights Reserved.",
+
+  "metaTitle": "SV Nivetha Boutique | Premium Boutique Collection",
+
+  "metaDescription": "Explore premium boutique collections including customized maxi dresses, anarkali dresses, sarees, umbrella tops and ready-to-wear fashion with WhatsApp enquiry."
+}

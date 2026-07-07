@@ -1,0 +1,51 @@
+[
+  {
+    "id": "FAQ001",
+    "category": "Ordering",
+    "question": "How can I place an order?",
+    "answer": "Browse products, select your preferred options, and send a WhatsApp enquiry. Our boutique team will contact you to confirm your order.",
+    "displayOrder": 1
+  },
+  {
+    "id": "FAQ002",
+    "category": "Customization",
+    "question": "Do you offer customized stitching?",
+    "answer": "Yes. We provide customized stitching based on your measurements and design preferences.",
+    "displayOrder": 2
+  },
+  {
+    "id": "FAQ003",
+    "category": "Delivery",
+    "question": "How long does delivery take?",
+    "answer": "Ready-to-wear products are dispatched quickly, while customized orders require additional tailoring time.",
+    "displayOrder": 3
+  },
+  {
+    "id": "FAQ004",
+    "category": "Payment",
+    "question": "How do I make payment?",
+    "answer": "Payment details will be shared during WhatsApp order confirmation.",
+    "displayOrder": 4
+  },
+  {
+    "id": "FAQ005",
+    "category": "Fabric",
+    "question": "Can I choose a different fabric?",
+    "answer": "Available fabrics depend on the selected design. Please contact us through WhatsApp for available options.",
+    "displayOrder": 5
+  },
+  {
+    "id": "FAQ006",
+    "category": "Care",
+    "question": "How should I care for my garments?",
+    "answer": "Follow the care instructions provided on each product page for the best garment life.",
+    "displayOrder": 6
+  },
+  {
+    "id": "FAQ007",
+    "category": "Returns",
+    "question": "Can customized products be returned?",
+    "answer": "Customized products are generally non-returnable unless there is a manufacturing defect.",
+    "displayOrder": 7
+  }
+]

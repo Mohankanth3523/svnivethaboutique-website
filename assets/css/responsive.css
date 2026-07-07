@@ -1,0 +1,135 @@
+/* ==========================================
+   DESKTOP LARGE
+========================================== */
+
+@media (min-width: 1440px) {
+
+    .container {
+        max-width: var(--container-width);
+    }
+
+}
+
+
+/* ==========================================
+   LAPTOP
+========================================== */
+
+@media (max-width: 1439px) {
+
+    .container {
+        padding-inline: 24px;
+    }
+
+}
+
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 1023px) {
+
+    :root {
+
+        --font-display: 3.25rem;
+        --font-hero: 2.85rem;
+        --font-h1: 2.4rem;
+        --font-h2: 2rem;
+        --font-h3: 1.75rem;
+
+    }
+  .header-actions .header-icon {
+        display: none;
+    }
+    .section {
+        padding-block: var(--space-80);
+    }
+
+    .section-lg {
+        padding-block: var(--space-96);
+    }
+
+    .grid-4 {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .grid-3 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .grid-2 {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 767px) {
+
+    :root {
+
+        --font-display: 2.6rem;
+        --font-hero: 2.3rem;
+        --font-h1: 2rem;
+        --font-h2: 1.75rem;
+        --font-h3: 1.5rem;
+        --font-h4: 1.35rem;
+
+    }
+
+    .container {
+        padding-inline: 16px;
+    }
+
+    .section {
+        padding-block: var(--space-64);
+    }
+
+    .section-lg {
+        padding-block: var(--space-80);
+    }
+
+    .grid,
+    .grid-2,
+    .grid-3,
+    .grid-4 {
+        grid-template-columns: 1fr;
+    }
+
+    .flex-mobile-column {
+        flex-direction: column;
+    }
+
+    .text-center-mobile {
+        text-align: center;
+    }
+
+}
+
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 479px) {
+
+    .container {
+        padding-inline: 14px;
+    }
+
+    :root {
+
+        --font-display: 2.2rem;
+        --font-hero: 2rem;
+        --font-h1: 1.8rem;
+        --font-h2: 1.6rem;
+        --font-h3: 1.4rem;
+
+    }
+
+}

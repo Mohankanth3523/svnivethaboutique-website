@@ -1,0 +1,250 @@
+/* ==========================================
+   PRODUCT DETAILS
+========================================== */
+
+.product-details {
+    padding: var(--space-96) 0;
+    background: var(--color-background);
+}
+
+.product-layout {
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    gap: var(--space-64);
+    align-items: start;
+}
+
+
+/* ==========================================
+   PRODUCT INFO
+========================================== */
+
+.product-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.product-category {
+    color: var(--color-secondary);
+    font-size: var(--font-small);
+    font-weight: var(--font-semibold);
+    text-transform: uppercase;
+    margin-bottom: var(--space-12);
+}
+
+.product-name {
+    margin-bottom: var(--space-20);
+}
+
+.product-rating {
+    display: flex;
+    align-items: center;
+    gap: var(--space-12);
+    margin-bottom: var(--space-24);
+}
+
+.product-rating-stars {
+    color: var(--color-secondary);
+}
+
+.product-review-count {
+    color: var(--color-text-secondary);
+    font-size: var(--font-small);
+}
+
+
+/* ==========================================
+   PRICE
+========================================== */
+
+.product-price-group {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--space-16);
+    margin-bottom: var(--space-24);
+}
+
+.product-current-price {
+    font-size: var(--font-h3);
+    font-weight: var(--font-bold);
+    color: var(--color-primary);
+}
+
+.product-original-price {
+    color: var(--color-text-secondary);
+    text-decoration: line-through;
+}
+
+.product-discount {
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: var(--color-error);
+    color: #ffffff;
+    font-size: var(--font-small);
+}
+
+
+/* ==========================================
+   AVAILABILITY
+========================================== */
+
+.product-availability {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-8);
+    margin-bottom: var(--space-24);
+    color: var(--color-success);
+    font-weight: var(--font-medium);
+}
+
+
+/* ==========================================
+   DESCRIPTION
+========================================== */
+
+.product-description {
+    margin-bottom: var(--space-32);
+}
+
+
+/* ==========================================
+   LISTS
+========================================== */
+
+.product-highlights,
+.product-care {
+    display: grid;
+    gap: var(--space-12);
+    margin-bottom: var(--space-32);
+}
+
+.product-highlights li,
+.product-care li {
+    display: flex;
+    align-items: center;
+    gap: var(--space-12);
+}
+
+
+/* ==========================================
+   SPECIFICATIONS
+========================================== */
+
+.product-specifications {
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    overflow: hidden;
+    margin-bottom: var(--space-32);
+}
+
+.specification-row {
+    display: flex;
+    justify-content: space-between;
+    gap: var(--space-24);
+    padding: var(--space-16) var(--space-24);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.specification-row:last-child {
+    border-bottom: none;
+}
+
+.specification-label {
+    color: var(--color-text-secondary);
+}
+
+.specification-value {
+    font-weight: var(--font-medium);
+}
+
+
+/* ==========================================
+   VARIANTS
+========================================== */
+
+.product-variants {
+    display: grid;
+    gap: var(--space-24);
+    margin-bottom: var(--space-40);
+}
+
+.variant-group {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-12);
+}
+
+.variant-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-12);
+}
+
+.variant-option {
+    min-width: 48px;
+    min-height: 48px;
+    padding: 0 var(--space-16);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-button);
+    background: var(--color-surface);
+    transition: all var(--transition-normal);
+}
+
+.variant-option:hover,
+.variant-option.active {
+    background: var(--color-primary);
+    border-color: var(--color-primary);
+    color: #ffffff;
+}
+
+
+/* ==========================================
+   WHATSAPP BUTTON
+========================================== */
+
+.product-whatsapp-button {
+    width: 100%;
+    min-height: 56px;
+    border-radius: var(--radius-button);
+    background: var(--color-accent);
+    color: #ffffff;
+    font-weight: var(--font-semibold);
+    transition: all var(--transition-normal);
+}
+
+.product-whatsapp-button:hover {
+    filter: brightness(.95);
+}
+
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width:1023px) {
+
+    .product-layout {
+        grid-template-columns: 1fr;
+        gap: var(--space-48);
+    }
+
+}
+
+@media (max-width:767px) {
+
+    .product-details {
+        padding: var(--space-64) 0;
+    }
+
+    .product-price-group {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .specification-row {
+        flex-direction: column;
+        gap: var(--space-8);
+    }
+
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "IG001",
+    "image": "assets/images/instagram/instagram-1.webp",
+    "alt": "Customized Maxi Dress",
+    "instagramUrl": "https://www.instagram.com/",
+    "displayOrder": 1
+  },
+  {
+    "id": "IG002",
+    "image": "assets/images/instagram/instagram-2.webp",
+    "alt": "Designer Saree Collection",
+    "instagramUrl": "https://www.instagram.com/",
+    "displayOrder": 2
+  },
+  {
+    "id": "IG003",
+    "image": "assets/images/instagram/instagram-3.webp",
+    "alt": "Wedding Boutique Collection",
+    "instagramUrl": "https://www.instagram.com/",
+    "displayOrder": 3
+  },
+  {
+    "id": "IG004",
+    "image": "assets/images/instagram/instagram-4.webp",
+    "alt": "Anarkali Dress",
+    "instagramUrl": "https://www.instagram.com/",
+    "displayOrder": 4
+  },
+  {
+    "id": "IG005",
+    "image": "assets/images/instagram/instagram-5.webp",
+    "alt": "Ready To Wear Collection",
+    "instagramUrl": "https://www.instagram.com/",
+    "displayOrder": 5
+  },
+  {
+    "id": "IG006",
+    "image": "assets/images/instagram/instagram-6.webp",
+    "alt": "Boutique Fashion",
+    "instagramUrl": "https://www.instagram.com/",
+    "displayOrder": 6
+  },
+  {
+    "id": "IG007",
+    "image": "assets/images/instagram/instagram-7.webp",
+    "alt": "Festival Collection",
+    "instagramUrl": "https://www.instagram.com/",
+    "displayOrder": 7
+  },
+  {
+    "id": "IG008",
+    "image": "assets/images/instagram/instagram-8.webp",
+    "alt": "Traditional Boutique Wear",
+    "instagramUrl": "https://www.instagram.com/",
+    "displayOrder": 8
+  }
+]

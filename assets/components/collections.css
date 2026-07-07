@@ -1,0 +1,160 @@
+/* ==========================================
+   FEATURED COLLECTIONS
+========================================== */
+
+.featured-collections {
+    padding: var(--space-96) 0;
+    background: var(--color-background);
+}
+
+.collections-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-32);
+}
+
+
+/* ==========================================
+   COLLECTION CARD
+========================================== */
+
+.collection-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: var(--radius-card);
+    background: var(--color-surface);
+    box-shadow: var(--shadow-medium);
+    min-height: 500px;
+}
+
+.collection-image {
+    position: absolute;
+    inset: 0;
+}
+
+.collection-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform var(--transition-slow);
+}
+
+.collection-card:hover .collection-image img {
+    transform: scale(1.08);
+}
+
+
+/* ==========================================
+   OVERLAY
+========================================== */
+
+.collection-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        180deg,
+        rgba(0,0,0,.15),
+        rgba(0,0,0,.65)
+    );
+}
+
+
+/* ==========================================
+   CONTENT
+========================================== */
+
+.collection-content {
+    position: absolute;
+    left: var(--space-32);
+    right: var(--space-32);
+    bottom: var(--space-32);
+    z-index: 2;
+    color: #ffffff;
+}
+
+.collection-title {
+    color: #ffffff;
+    margin-bottom: var(--space-16);
+}
+
+.collection-description {
+    color: rgba(255,255,255,.9);
+    margin-bottom: var(--space-24);
+    max-width: 420px;
+}
+
+
+/* ==========================================
+   BUTTON
+========================================== */
+
+.collection-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 180px;
+    height: 52px;
+    padding-inline: var(--space-32);
+    border-radius: var(--radius-button);
+    background: var(--color-secondary);
+    color: var(--color-text-primary);
+    font-weight: var(--font-semibold);
+    transition: all var(--transition-normal);
+}
+
+.collection-button:hover {
+    background: var(--color-primary);
+    color: #ffffff;
+}
+
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width:1023px) {
+
+    .collections-grid {
+        grid-template-columns: repeat(2,1fr);
+        gap: var(--space-24);
+    }
+
+    .collection-card {
+        min-height: 420px;
+    }
+
+}
+
+@media (max-width:767px) {
+
+    .featured-collections {
+        padding: var(--space-64) 0;
+    }
+
+    .collections-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .collection-card {
+        min-height: 380px;
+    }
+
+    .collection-content {
+        left: var(--space-24);
+        right: var(--space-24);
+        bottom: var(--space-24);
+    }
+
+}
+
+@media (max-width:479px) {
+
+    .collection-card {
+        min-height: 340px;
+    }
+
+    .collection-button {
+        width: 100%;
+    }
+
+}

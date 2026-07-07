@@ -1,0 +1,186 @@
+/* ==========================================
+   FILTER LAYOUT
+========================================== */
+
+.filters {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-24);
+}
+
+.filter-sidebar {
+    width: 300px;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    padding: var(--space-24);
+    box-shadow: var(--shadow-small);
+    position: sticky;
+    top: calc(var(--header-height) + var(--space-24));
+}
+
+
+/* ==========================================
+   FILTER GROUP
+========================================== */
+
+.filter-group {
+    padding-bottom: var(--space-24);
+    margin-bottom: var(--space-24);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.filter-group:last-child {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.filter-title {
+    margin-bottom: var(--space-16);
+    font-size: var(--font-body);
+    font-weight: var(--font-semibold);
+}
+
+
+/* ==========================================
+   FILTER OPTIONS
+========================================== */
+
+.filter-options {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-12);
+}
+
+.filter-option {
+    display: flex;
+    align-items: center;
+    gap: var(--space-12);
+}
+
+.filter-option input {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--color-primary);
+}
+
+.filter-option label {
+    cursor: pointer;
+    color: var(--color-text-primary);
+}
+
+
+/* ==========================================
+   PRICE RANGE
+========================================== */
+
+.price-range {
+    display: flex;
+    align-items: center;
+    gap: var(--space-12);
+}
+
+.price-range input {
+    height: 48px;
+    padding: 0 var(--space-16);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-input);
+    background: var(--color-surface);
+}
+
+
+/* ==========================================
+   FILTER ACTIONS
+========================================== */
+
+.filter-actions {
+    display: flex;
+    gap: var(--space-12);
+    margin-top: var(--space-24);
+}
+
+.filter-button {
+    flex: 1;
+    height: 48px;
+    border-radius: var(--radius-button);
+    transition: all var(--transition-normal);
+}
+
+.filter-apply {
+    background: var(--color-primary);
+    color: #ffffff;
+}
+
+.filter-reset {
+    border: 1px solid var(--color-border);
+    background: var(--color-surface);
+}
+
+.filter-apply:hover {
+    background: var(--color-secondary);
+    color: var(--color-text-primary);
+}
+
+.filter-reset:hover {
+    background: var(--color-background);
+}
+
+
+/* ==========================================
+   MOBILE FILTER
+========================================== */
+
+.filter-sheet {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: -100%;
+    background: var(--color-surface);
+    border-radius: 24px 24px 0 0;
+    padding: var(--space-24);
+    box-shadow: var(--shadow-large);
+    z-index: var(--z-modal);
+    transition: bottom var(--transition-normal);
+}
+
+.filter-sheet.active {
+    bottom: 0;
+}
+
+.filter-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.4);
+    opacity: 0;
+    visibility: hidden;
+    transition: all var(--transition-normal);
+    z-index: calc(var(--z-modal) - 1);
+}
+
+.filter-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width:1023px) {
+
+    .filter-sidebar {
+        display: none;
+    }
+
+}
+
+@media (min-width:1024px) {
+
+    .filter-sheet,
+    .filter-overlay {
+        display: none;
+    }
+
+}

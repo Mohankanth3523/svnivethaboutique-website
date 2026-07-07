@@ -1,0 +1,44 @@
+[
+  {
+    "id": "BAN001",
+    "title": "Luxury Boutique Collection",
+    "subtitle": "Premium Women's Fashion",
+    "description": "Discover elegant customized dresses, designer sarees and handcrafted boutique collections for every occasion.",
+    "image": "assets/images/banners/hero-1.webp",
+    "mobileImage": "assets/images/banners/hero-1-mobile.webp",
+    "buttonText": "Explore Collection",
+    "buttonLink": "shop.html",
+    "secondaryButtonText": "WhatsApp Enquiry",
+    "secondaryButtonLink": "#",
+    "displayOrder": 1,
+    "active": true
+  },
+  {
+    "id": "BAN002",
+    "title": "Wedding Collection",
+    "subtitle": "Designed For Your Special Day",
+    "description": "Premium bridal and wedding outfits crafted with elegance and perfection.",
+    "image": "assets/images/banners/hero-2.webp",
+    "mobileImage": "assets/images/banners/hero-2-mobile.webp",
+    "buttonText": "Shop Wedding",
+    "buttonLink": "shop.html?collection=wedding-collection",
+    "secondaryButtonText": "WhatsApp Enquiry",
+    "secondaryButtonLink": "#",
+    "displayOrder": 2,
+    "active": true
+  },
+  {
+    "id": "BAN003",
+    "title": "Custom Stitching",
+    "subtitle": "Tailored For You",
+    "description": "Personalized stitching and custom boutique wear with premium finishing.",
+    "image": "assets/images/banners/hero-3.webp",
+    "mobileImage": "assets/images/banners/hero-3-mobile.webp",
+    "buttonText": "Explore Services",
+    "buttonLink": "shop.html",
+    "secondaryButtonText": "WhatsApp Enquiry",
+    "secondaryButtonLink": "#",
+    "displayOrder": 3,
+    "active": true
+  }
+]

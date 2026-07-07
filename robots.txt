@@ -1,0 +1,7 @@
+User-agent: *
+
+Allow: /
+
+Disallow: /assets/
+
+Sitemap: https://www.svnivethaboutique.com/sitemap.xml

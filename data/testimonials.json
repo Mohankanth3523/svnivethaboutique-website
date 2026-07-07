@@ -1,0 +1,42 @@
+[
+  {
+    "id": "T001",
+    "name": "Priya S.",
+    "location": "Bangalore",
+    "rating": 5,
+    "message": "Excellent stitching quality and perfect fitting. Highly recommended.",
+    "image": "assets/images/testimonials/priya.webp",
+    "displayOrder": 1,
+    "featured": true
+  },
+  {
+    "id": "T002",
+    "name": "Keerthana R.",
+    "location": "Chennai",
+    "rating": 5,
+    "message": "Beautiful bridal outfit with premium finishing. The service was outstanding.",
+    "image": "assets/images/testimonials/keerthana.webp",
+    "displayOrder": 2,
+    "featured": true
+  },
+  {
+    "id": "T003",
+    "name": "Divya M.",
+    "location": "Coimbatore",
+    "rating": 5,
+    "message": "Loved the customized maxi dress. Quality exceeded my expectations.",
+    "image": "assets/images/testimonials/divya.webp",
+    "displayOrder": 3,
+    "featured": true
+  },
+  {
+    "id": "T004",
+    "name": "Nandhini K.",
+    "location": "Hosur",
+    "rating": 5,
+    "message": "Professional service and timely delivery. Will definitely order again.",
+    "image": "assets/images/testimonials/nandhini.webp",
+    "displayOrder": 4,
+    "featured": false
+  }
+]

@@ -1,0 +1,172 @@
+/* ==========================================
+   PRODUCT GRID SECTION
+========================================== */
+
+.product-grid-section {
+    padding: var(--space-96) 0;
+    background: var(--color-background);
+}
+
+
+/* ==========================================
+   HEADER
+========================================== */
+
+.product-grid-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--space-24);
+    margin-bottom: var(--space-40);
+}
+
+.product-count {
+    color: var(--color-text-secondary);
+    font-size: var(--font-small);
+}
+
+
+/* ==========================================
+   GRID
+========================================== */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-24);
+}
+
+
+/* ==========================================
+   PAGINATION
+========================================== */
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: var(--space-12);
+    margin-top: var(--space-48);
+}
+
+.pagination-button {
+    min-width: 46px;
+    height: 46px;
+    padding-inline: var(--space-16);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-button);
+
+    background: var(--color-surface);
+
+    transition: all var(--transition-normal);
+}
+
+.pagination-button:hover,
+.pagination-button.active {
+    background: var(--color-primary);
+    color: #ffffff;
+    border-color: var(--color-primary);
+}
+
+
+/* ==========================================
+   EMPTY STATE
+========================================== */
+
+.product-empty {
+    text-align: center;
+    padding: var(--space-96) var(--space-24);
+}
+
+.product-empty-image {
+    width: 180px;
+    margin-inline: auto;
+    margin-bottom: var(--space-24);
+}
+
+.product-empty-title {
+    margin-bottom: var(--space-16);
+}
+
+.product-empty-description {
+    margin-inline: auto;
+    margin-bottom: var(--space-32);
+}
+
+
+/* ==========================================
+   SKELETON LOADING
+========================================== */
+
+.product-skeleton {
+    border-radius: var(--radius-card);
+    overflow: hidden;
+    background: var(--color-surface);
+    box-shadow: var(--shadow-small);
+}
+
+.skeleton-image {
+    aspect-ratio: 4 / 5;
+    animation: pulse 1.5s infinite;
+    background: #ececec;
+}
+
+.skeleton-content {
+    padding: var(--space-24);
+}
+
+.skeleton-line {
+    height: 14px;
+    margin-bottom: var(--space-16);
+    border-radius: 999px;
+    animation: pulse 1.5s infinite;
+    background: #ececec;
+}
+
+.skeleton-line:last-child {
+    width: 60%;
+}
+
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width:1023px) {
+
+    .product-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
+
+@media (max-width:767px) {
+
+    .product-grid-section {
+        padding: var(--space-64) 0;
+    }
+
+    .product-grid-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--space-16);
+    }
+
+}
+
+@media (max-width:479px) {
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+}

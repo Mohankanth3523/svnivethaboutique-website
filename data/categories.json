@@ -1,0 +1,79 @@
+[
+  {
+    "id": "C001",
+    "name": "Customized Maxi Dresses",
+    "slug": "customized-maxi-dresses",
+    "description": "Premium customized maxi dresses tailored for every occasion.",
+    "image": "assets/images/categories/maxi.webp",
+    "productCount": 12,
+    "displayOrder": 1,
+    "featured": true,
+    "status": "active"
+  },
+  {
+    "id": "C002",
+    "name": "Umbrella Tops",
+    "slug": "umbrella-tops",
+    "description": "Elegant umbrella tops with modern designs.",
+    "image": "assets/images/categories/umbrella-top.webp",
+    "productCount": 8,
+    "displayOrder": 2,
+    "featured": true,
+    "status": "active"
+  },
+  {
+    "id": "C003",
+    "name": "Ready-To-Wear Dresses",
+    "slug": "ready-to-wear-dresses",
+    "description": "Ready-to-wear dresses for everyday elegance.",
+    "image": "assets/images/categories/ready-to-wear.webp",
+    "productCount": 15,
+    "displayOrder": 3,
+    "featured": true,
+    "status": "active"
+  },
+  {
+    "id": "C004",
+    "name": "Anarkali Dresses",
+    "slug": "anarkali-dresses",
+    "description": "Traditional and designer Anarkali collections.",
+    "image": "assets/images/categories/anarkali.webp",
+    "productCount": 10,
+    "displayOrder": 4,
+    "featured": true,
+    "status": "active"
+  },
+  {
+    "id": "C005",
+    "name": "Sarees",
+    "slug": "sarees",
+    "description": "Premium silk, cotton and designer sarees.",
+    "image": "assets/images/categories/sarees.webp",
+    "productCount": 18,
+    "displayOrder": 5,
+    "featured": true,
+    "status": "active"
+  },
+  {
+    "id": "C006",
+    "name": "Custom Stitching",
+    "slug": "custom-stitching",
+    "description": "Customized stitching with perfect fitting.",
+    "image": "assets/images/categories/custom-stitching.webp",
+    "productCount": 6,
+    "displayOrder": 6,
+    "featured": false,
+    "status": "active"
+  },
+  {
+    "id": "C007",
+    "name": "Old Saree Conversion",
+    "slug": "old-saree-conversion",
+    "description": "Transform old sarees into beautiful new outfits.",
+    "image": "assets/images/categories/old-saree-conversion.webp",
+    "productCount": 4,
+    "displayOrder": 7,
+    "featured": false,
+    "status": "active"
+  }
+]
