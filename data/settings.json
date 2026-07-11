@@ -4,8 +4,10 @@
   "websiteDescription": "Premium Boutique Commerce Website",
   "websiteUrl": "https://www.svnivethaboutique.com",
 
-  "logo": "assets/images/logo.png",
+  "logo":"assets/images/headlogo.webp" ,
+  "footerlogo":"assets/images/logo.webp",
   "favicon": "favicon.ico",
+  "announcementBar": "Premium Boutique • WhatsApp Enquiry",
 
   "primaryColor": "#7B2334",
   "secondaryColor": "#D4AF37",

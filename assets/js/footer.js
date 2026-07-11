@@ -18,7 +18,7 @@ export async function renderFooter() {
                     <div class="footer-brand">
 
                         <img
-                            src="${settings.logo}"
+                            src="${settings.footerlogo}"
                             alt="${settings.websiteName}"
                             class="footer-logo">
 

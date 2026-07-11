@@ -9,8 +9,9 @@ export async function renderHeader() {
     const settings = await loadSettings();
 
     container.innerHTML = `
+
         <div class="announcement-bar">
-            Premium Boutique Collection • WhatsApp Enquiry Available
+            ${settings.announcementBar}
         </div>
 
         <header class="site-header">
@@ -26,7 +27,9 @@ export async function renderHeader() {
                             alt="${settings.websiteName}">
 
                         <span class="site-logo-text">
+
                             ${settings.websiteName}
+
                         </span>
 
                     </a>
@@ -35,11 +38,35 @@ export async function renderHeader() {
 
                         <ul class="navigation-list">
 
-                            <li><a class="navigation-link" href="index.html">Home</a></li>
-                            <li><a class="navigation-link" href="shop.html">Shop</a></li>
-                            <li><a class="navigation-link" href="about.html">About</a></li>
-                            <li><a class="navigation-link" href="contact.html">Contact</a></li>
-                            <li><a class="navigation-link" href="faq.html">FAQ</a></li>
+                            <li>
+                                <a class="navigation-link" href="index.html">
+                                    Home
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="navigation-link" href="shop.html">
+                                    Shop
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="navigation-link" href="about.html">
+                                    About
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="navigation-link" href="contact.html">
+                                    Contact
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="navigation-link" href="faq.html">
+                                    FAQ
+                                </a>
+                            </li>
 
                         </ul>
 
@@ -67,14 +94,6 @@ export async function renderHeader() {
 
                         </a>
 
-                        <button
-                            class="mobile-menu-button"
-                            aria-label="Open Menu">
-
-                            <i data-lucide="menu"></i>
-
-                        </button>
-
                     </div>
 
                 </div>
@@ -83,99 +102,62 @@ export async function renderHeader() {
 
         </header>
 
-        <nav class="mobile-navigation">
+        <!-- Mobile Bottom Navigation -->
 
-            <div class="mobile-menu-header">
+        <nav class="mobile-bottom-nav">
 
-                <button
-                    class="mobile-close-button"
-                    aria-label="Close Menu">
+            <a href="index.html" class="bottom-nav-item">
 
-                    <i data-lucide="x"></i>
+                <i data-lucide="house"></i>
 
-                </button>
+                <span>Home</span>
 
-            </div>
+            </a>
 
-            <ul class="navigation-list">
+            <a href="about.html" class="bottom-nav-item">
 
-                <li><a class="navigation-link" href="index.html">Home</a></li>
+             <i data-lucide="building-2"></i>
 
-                <li><a class="navigation-link" href="shop.html">Shop</a></li>
+                <span>About</span>
 
-                <li><a class="navigation-link" href="about.html">About</a></li>
+            </a>
 
-                <li><a class="navigation-link" href="contact.html">Contact</a></li>
+            <a href="shop.html" class="bottom-nav-item">
 
-                <li><a class="navigation-link" href="faq.html">FAQ</a></li>
+                <i data-lucide="shopping-bag"></i>
 
-                <li class="mobile-divider"></li>
+                <span>Shop</span>
 
-                <li>
+            </a>
 
-                    <a
-                        class="navigation-link"
-                        href="wishlist.html">
+            <a href="wishlist.html" class="bottom-nav-item">
 
-                        <i data-lucide="heart"></i>
+                <i data-lucide="heart"></i>
 
-                        <span>Wishlist</span>
+                <span>Wishlist</span>
 
-                    </a>
+            </a>
 
-                </li>
+            <a
+                href="https://wa.me/${settings.whatsappNumber}"
+                target="_blank"
+                rel="noopener"
+                class="bottom-nav-item">
 
-                <li>
+                <i data-lucide="message-circle"></i>
 
-                    <a
-                        class="navigation-link"
-                        href="https://wa.me/${settings.whatsappNumber}"
-                        target="_blank"
-                        rel="noopener">
+                <span>WhatsApp</span>
 
-                        <i data-lucide="message-circle"></i>
-
-                        <span>WhatsApp</span>
-
-                    </a>
-
-                </li>
-
-            </ul>
+            </a>
 
         </nav>
+
     `;
 
     if (window.lucide) {
+
         lucide.createIcons();
+
     }
-
-    const menuButton = container.querySelector(".mobile-menu-button");
-    const closeButton = container.querySelector(".mobile-close-button");
-    const mobileNavigation = container.querySelector(".mobile-navigation");
-
-    menuButton.addEventListener("click", () => {
-
-        mobileNavigation.classList.add("active");
-
-    });
-
-    closeButton.addEventListener("click", () => {
-
-        mobileNavigation.classList.remove("active");
-
-    });
-
-    const mobileLinks = container.querySelectorAll(".mobile-navigation .navigation-link");
-
-    mobileLinks.forEach(link => {
-
-        link.addEventListener("click", () => {
-
-            mobileNavigation.classList.remove("active");
-
-        });
-
-    });
 
 }

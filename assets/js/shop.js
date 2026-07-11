@@ -2,6 +2,10 @@ import { loadProducts } from "./products.js";
 import { applyFilters } from "./filters.js";
 import { sortProducts } from "./sorting.js";
 import { getQueryParam } from "./utils.js";
+import {
+    toggleWishlist,
+    isInWishlist
+} from "./wishlist.js";
 
 let products = [];
 let filteredProducts = [];
@@ -39,16 +43,23 @@ function applyUrlFilters() {
         const keyword = search.toLowerCase();
 
         filteredProducts = filteredProducts.filter(product =>
+
             product.name.toLowerCase().includes(keyword) ||
+
             product.description.toLowerCase().includes(keyword) ||
+
             product.category.toLowerCase().includes(keyword)
+
         );
 
     }
 
     filteredProducts = sortProducts(
+
         filteredProducts,
+
         sort || "newest"
+
     );
 
 }
@@ -58,6 +69,7 @@ function renderProducts(container) {
     if (!filteredProducts.length) {
 
         container.innerHTML = `
+
             <div class="product-empty">
 
                 <h2>No Products Found</h2>
@@ -67,6 +79,7 @@ function renderProducts(container) {
                 </p>
 
             </div>
+
         `;
 
         return;
@@ -84,27 +97,48 @@ function renderProducts(container) {
                     alt="${product.name}"
                     loading="lazy">
 
+                <button
+                    class="wishlist-button ${isInWishlist(product.id) ? "active" : ""}"
+                    data-id="${product.id}"
+                    aria-label="Wishlist">
+
+                    <i data-lucide="heart"></i>
+
+                </button>
+
             </div>
 
             <div class="product-content">
 
                 <div class="product-category">
+
                     ${product.category}
+
                 </div>
 
                 <h3 class="product-title">
+
                     ${product.name}
+
                 </h3>
 
                 <div class="product-price">
 
                     <span class="current-price">
+
                         ₹${product.price}
+
                     </span>
 
+                    ${product.originalPrice ? `
+
                     <span class="original-price">
+
                         ₹${product.originalPrice}
+
                     </span>
+
+                    ` : ""}
 
                 </div>
 
@@ -121,5 +155,37 @@ function renderProducts(container) {
         </article>
 
     `).join("");
+
+    if (window.lucide) {
+
+        lucide.createIcons();
+
+    }
+
+    const wishlistButtons = container.querySelectorAll(".wishlist-button");
+
+    wishlistButtons.forEach(button => {
+
+        button.addEventListener("click", event => {
+
+            event.preventDefault();
+
+            event.stopPropagation();
+
+            const id = Number(button.dataset.id);
+
+            toggleWishlist(id);
+
+            button.classList.toggle(
+
+                "active",
+
+                isInWishlist(id)
+
+            );
+
+        });
+
+    });
 
 }
